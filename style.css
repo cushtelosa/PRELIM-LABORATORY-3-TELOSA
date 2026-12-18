@@ -1,0 +1,229 @@
+
+body {
+    font-family: 'Playpen Sans', cursive;
+    background-color: #d3dff3;
+    color: #354b45;
+    margin: 0;
+    padding: 40px 20px;
+}
+.container {
+    max-width: 850px;
+    height: 350px;
+    margin: auto;
+    background-image: url('kamakura2.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* bg logo */
+.logo img {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid white;
+}
+h1 {
+    color: white;
+    margin: 12px 0 5px 0;
+    text-shadow: 2px 2px 5px black;
+}
+
+.subtitle {
+    color: white;
+    text-shadow: 1px 1px 4px black;
+}
+.navigation {
+    max-width: 850px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.navigation a {
+    color: #354b45;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    color: #a17c50;
+}
+.home {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    background-color: #fffdf8;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.home h2 {
+    color: #354b45;
+}
+
+.home p {
+    line-height: 1.7;
+}
+.featured-image {
+    position: relative;
+    margin: 25px auto;
+}
+
+.featured-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.featured-image h3 {
+    position: absolute;
+    top: 40%;
+    left: 0;
+    right: 0;
+    color: white;
+    font-size: 35px;
+    text-shadow: 2px 2px 5px black;
+}
+.about {
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 30px;
+    background-color: #fffdf8;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.about h2 {
+    margin-bottom: 15px;
+}
+
+.about p {
+    text-align: justify;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+.navigation {
+    max-width: 850px;
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.navigation a {
+    color: #354b45;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.navigation a:hover {
+    color: #a17c50;
+    background-color: #fffdf8;
+    border-radius: 8px;
+}
+.featured-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.featured-image img:hover {
+    transform: scale(1.03);
+    filter: brightness(80%);
+    cursor: pointer;
+}
+.about {
+    background-color: #fffdf8;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 850px;
+    border-radius: 10px;
+}
+
+.about p {
+    line-height: 1.5;
+}
+
+.gallery {
+    background-color: #fffdf8;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 850px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.gallery-images img {
+    width: 200px;
+    height: 150px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.gallery-images img:hover {
+    transform: scale(1.05);
+}
+.contact {
+    background-color: #fffdf8;
+    max-width: 850px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.contact h2,
+.contact p {
+    text-align: center;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact textarea {
+    height: 120px;
+}
+
+.buttons {
+    text-align: center;
+}
+
+.contact button {
+    background-color: #354b45;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: #a17c50;
+}
+.footer {
+    background-color: #354b45;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
